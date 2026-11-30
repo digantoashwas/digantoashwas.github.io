@@ -1,0 +1,15 @@
+---
+title: "Contact"
+---
+
+I welcome questions about my work and conversations about research collaboration and PhD opportunities.
+
+| | |
+|---|---|
+| **Email** | [diganto.1902257@bau.edu.bd](mailto:diganto.1902257@bau.edu.bd) |
+| **ORCID** | [orcid.org/YOUR-ORCID-ID](https://orcid.org/YOUR-ORCID-ID){target="_blank"} |
+| **ResearchGate** | [ResearchGate profile](https://www.researchgate.net/profile/YOUR-PROFILE){target="_blank"} |
+| **LinkedIn** | [diganto-ashwas](https://www.linkedin.com/in/diganto-ashwas-0811a21b9){target="_blank"} |
+| **Location** | Bangladesh |
+
+[Download my CV](files/Diganto-Ashwas-CV.pdf){.btn .btn-primary download="Diganto-Ashwas-CV.pdf"}

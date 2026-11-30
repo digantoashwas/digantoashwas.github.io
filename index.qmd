@@ -1,0 +1,51 @@
+---
+title: "Diganto Ashwas"
+subtitle: "M.Sc. in Agricultural Chemistry | Research Assistant, Green Chemistry Lab, Bangladesh Agricultural University"
+image: images/profile.jpg
+about:
+  template: trestles
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:diganto.1902257@bau.edu.bd
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/diganto-ashwas-0811a21b9
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/YOUR-ORCID-ID
+    - icon: mortarboard
+      text: ResearchGate
+      href: https://www.researchgate.net/profile/YOUR-PROFILE
+    - icon: file-earmark-pdf
+      text: CV
+      href: cv.qmd
+---
+
+## About Me
+
+I am an agricultural chemistry researcher and a recipient of the National Science and Technology (NST) Fellowship from the Ministry of Science and Technology, Bangladesh. I completed my M.Sc. in Agricultural Chemistry at Bangladesh Agricultural University (CGPA 3.956/4.00), and I work on the ACIAR-funded project on soil health in Bangladesh (SLAM/2021/107).
+
+I am applying for PhD programs in the United States.
+
+## Research Interests
+
+I want to develop sustainable soil and crop management strategies for climate-resilient agriculture. My work so far centers on biochar-based soil amendments, nutrient use efficiency, and how crops cope with stress such as soil salinity and drought.
+
+## What I Do
+
+- Design and run pot and field experiments on soil amendments and crop stress
+- Measure plant physiological and biochemical responses (chlorophyll, proline, electrolyte leakage, membrane stability, leaf water potential)
+- Analyze soil and plant nutrients (flame photometry, atomic absorption spectrophotometry, titration, colorimetry)
+- Analyze data in R, including ANOVA, post-hoc tests, and PCA
+
+## How I Work
+
+I plan experiments with proper design and replication, keep structured datasets, and analyze them in a reproducible way in R. I also work directly with farmers and field teams, so my questions come from real field problems.
+
+## Highlights
+
+- A biochar-Trichoderma composite raised sunflower grain yield by **152%** under salinity stress compared with the untreated control.
+- A biochar-coated urea slow-release fertilizer improved nitrogen use efficiency by **45%**.
+- First-author-level contribution to a published paper and a co-authored review under review (see [Publications](publications.qmd)).

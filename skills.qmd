@@ -1,0 +1,49 @@
+---
+title: "Analytical Skills"
+---
+
+## Statistical Analysis and Software
+
+| Skill | Where I used it |
+|---|---|
+| Two-way ANOVA, Tukey's HSD | M.Sc. thesis on sunflower under salinity stress |
+| Principal component analysis (PCA) | M.Sc. thesis, linking physiological, biochemical, and nutrient traits |
+| Experimental design | Completely randomized design with four replications (thesis); field and pot trials (ACIAR project) |
+| **R / RStudio** | Main tool for analysis and figures |
+| Minitab, GraphPad Prism | Statistical analysis and graphs in the Green Chemistry Lab |
+| ImageJ | Image analysis (trained in scientific photography) |
+| MS Excel | Data management and reporting |
+
+## Laboratory Analysis
+
+- Nutrient analysis: flame photometry, atomic absorption spectrophotometry, titration, turbidimetry, colorimetry
+- Plant physiological assays: chlorophyll, electrolyte leakage, membrane stability, leaf water potential
+- Biochemical assays: proline, DPPH
+- Soil and organic matter chemistry
+- Biochar and fertilizer formulation
+
+## Field Research
+
+- Pot and field experimentation
+- Crop monitoring and data collection
+- Working with farmers and field teams
+
+## A Small Example in R
+
+```{r}
+#| echo: true
+#| message: false
+# Replace these made-up numbers with real data or delete this section.
+library(ggplot2)
+
+d <- data.frame(
+  treatment = rep(c("Control", "Biochar", "Trichoderma", "Biochar + Trichoderma"), each = 4),
+  yield = c(10, 11, 9, 10,  14, 13, 15, 14,  13, 14, 12, 13,  25, 26, 24, 25)
+)
+d$treatment <- factor(d$treatment, levels = unique(d$treatment))
+
+ggplot(d, aes(treatment, yield)) +
+  geom_boxplot(fill = "#8fbc8f") +
+  labs(x = NULL, y = "Yield (illustrative values)") +
+  theme_minimal(base_size = 13)
+```

@@ -1,0 +1,30 @@
+---
+title: "Awards & Training"
+---
+
+## Awards and Honors
+
+- **National Science and Technology (NST) Fellowship**, Ministry of Science and Technology, Bangladesh, for M.Sc. research in Agricultural Chemistry
+- **1st Runner-up, Hult Prize at Bangladesh Agricultural University (2023)**, an international social entrepreneurship competition
+
+## Training
+
+- Data Analysis course covering RStudio, Minitab, GraphPad Prism, and MS Excel
+- One-day training in scientific photography, including image analysis with ImageJ
+- 7-day agricultural field training, Department of Extension Education, BAU
+
+## Language Proficiency
+
+- **IELTS Overall 7.5** (Listening 8.5, Reading 7.5, Writing 6.5, Speaking 7.0)
+- Bangla (native), English (fluent)
+
+## Certificates
+
+<!-- Add one line per certificate. In Google Drive, set sharing to "Anyone with the link: Viewer".
+- **Certificate name**, Issuer (year) [View certificate](https://drive.google.com/file/d/XXXX/view){target="_blank"}
+-->
+
+## Leadership
+
+- Former Organizing Secretary, BAU Musical Regiment (2023–2026)
+- Former Cultural Secretary, Ankur Cultural Organization (2024–2026)

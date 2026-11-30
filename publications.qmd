@@ -1,0 +1,22 @@
+---
+title: "Publications"
+---
+
+## Published
+
+1. Paul, T., Etu, S. Y., **Ashwas, D.**, Datta, M., Joty, S. S., Mohiuddin, K. M., and Saha, B. K.\* (2025).
+   Organo-mineral nitrogen fertilizer enhances growth, nitrogen use efficiency, and protein content in red amaranth.
+   *Archives of Agriculture and Environmental Science*, 10(4). Published 25 December 2025.
+   [Read paper](https://journals.aesacademy.org/index.php/aaes/article/view/10-04-013){target="_blank"}
+
+## Under Review
+
+2. Bhuiyan, M. T., Etu, S. Y., **Ashwas, D.**, Joty, S. S., Nahar, K., Khan, M. S. I., Hasan, M. K., Sultana, R., and Saha, B. K.\*
+   Organo-mineral amendments for remediation of heavy metal-contaminated soils: Mechanisms, recent advances, and future perspectives.
+   *Journal of Food Composition and Analysis* (Elsevier). Under review.
+
+## In Preparation
+
+<!-- Add manuscripts from your M.Sc. thesis here, for example the sunflower salinity study. -->
+
+*\*Corresponding author: Prof. Dr. Biplob Kumar Saha*

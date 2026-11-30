@@ -1,0 +1,9 @@
+---
+title: "Academic CV"
+---
+
+[Download CV (PDF)](files/Diganto-Ashwas-CV.pdf){.btn .btn-primary download="Diganto-Ashwas-CV.pdf"}
+[Open in new tab](files/Diganto-Ashwas-CV.pdf){.btn .btn-outline-secondary target="_blank"}
+
+<iframe src="files/Diganto-Ashwas-CV.pdf" width="100%" height="900px"
+        style="border:1px solid #ccc; margin-top:20px;"></iframe>

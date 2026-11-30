@@ -1,0 +1,50 @@
+---
+title: "Research Experience"
+---
+
+## M.Sc. Thesis Researcher
+**Department of Agricultural Chemistry, Bangladesh Agricultural University** | *Nov 2024 – Jun 2025*
+Funded by ACIAR Project No. SLAM/2021/107. Supervisor: Prof. Dr. Biplob Kumar Saha.
+
+**Thesis:** Biochar-Trichoderma Application for Enhancing Resilience in Sunflower to Salinity Stress for Better Yield and Nutritional Quality (submitted February 2026)
+
+**Question.** Can a biochar-Trichoderma composite help sunflower tolerate salinity and still give good yield and nutritional quality?
+
+**Methods.** I designed and ran a pot experiment on sunflower (BARI Surjomukhi-2) under non-saline (0.06 dS/m) and saline (12 dS/m) conditions. Treatments were control, biochar, Trichoderma, and the biochar-Trichoderma composite, in a completely randomized design with four replications. I measured:
+
+- growth and yield
+- physiological traits: chlorophyll, electrolyte leakage, membrane stability, leaf water potential
+- biochemical traits: proline, DPPH
+- seed and shoot nutrients: Ca, Mg, S, P, Na, K
+
+I analyzed the data in R using two-way ANOVA, Tukey's HSD, and PCA.
+
+**Result.** The composite increased grain yield by 152% under salinity stress (131% overall) compared with the untreated control. Treated plants grown under saline conditions matched or exceeded the non-saline control.
+
+<!-- Add your photos: copy files into the images folder, then remove the comment markers
+::: {layout-ncol=2}
+![Sunflower pot experiment](images/thesis-1.jpg)
+
+![Laboratory analysis](images/thesis-2.jpg)
+:::
+-->
+
+---
+
+## Research Assistant
+**Green Chemistry Lab, Department of Agricultural Chemistry, Bangladesh Agricultural University** | *Feb 2024 – Present*
+ACIAR project: "Developing and translating soil health information in Bangladesh with farmers and for farmers to build resilient agricultural systems" (SLAM/2021/107)
+
+- **Biochar-Trichoderma composite:** formulated a soil amendment that increased sunflower grain yield by 152% under salinity stress.
+- **Biochar-coated urea (BCU):** developed a slow-release fertilizer that improved nitrogen use efficiency by 45% and reduced nitrogen loss.
+- **Field and pot trials:** collected and analyzed soil and plant samples, working with farmers and field teams.
+- **Related studies:** contributed to a vermicompost-Trichoderma composite for drought tolerance in cauliflower, and assisted a fellow M.Sc. researcher with data collection and sample analysis in a biochar-silicon drought study on rice.
+- **Data management:** maintained structured datasets and prepared progress reports for supervisors, using RStudio, Minitab, GraphPad Prism, and MS Excel.
+
+<!--
+::: {layout-ncol=2}
+![Biochar-coated urea](images/bcu-1.jpg)
+
+![Field trial](images/field-1.jpg)
+:::
+-->

@@ -1,0 +1,184 @@
+[
+  {
+    "objectID": "skills.html",
+    "href": "skills.html",
+    "title": "Analytical Skills",
+    "section": "",
+    "text": "Skill\nWhere I used it\n\n\n\n\nTwo-way ANOVA, Tukey’s HSD\nM.Sc. thesis on sunflower under salinity stress\n\n\nPrincipal component analysis (PCA)\nM.Sc. thesis, linking physiological, biochemical, and nutrient traits\n\n\nExperimental design\nCompletely randomized design with four replications (thesis); field and pot trials (ACIAR project)\n\n\nR / RStudio\nMain tool for analysis and figures\n\n\nMinitab, GraphPad Prism\nStatistical analysis and graphs in the Green Chemistry Lab\n\n\nImageJ\nImage analysis (trained in scientific photography)\n\n\nMS Excel\nData management and reporting"
+  },
+  {
+    "objectID": "skills.html#statistical-analysis-and-software",
+    "href": "skills.html#statistical-analysis-and-software",
+    "title": "Analytical Skills",
+    "section": "",
+    "text": "Skill\nWhere I used it\n\n\n\n\nTwo-way ANOVA, Tukey’s HSD\nM.Sc. thesis on sunflower under salinity stress\n\n\nPrincipal component analysis (PCA)\nM.Sc. thesis, linking physiological, biochemical, and nutrient traits\n\n\nExperimental design\nCompletely randomized design with four replications (thesis); field and pot trials (ACIAR project)\n\n\nR / RStudio\nMain tool for analysis and figures\n\n\nMinitab, GraphPad Prism\nStatistical analysis and graphs in the Green Chemistry Lab\n\n\nImageJ\nImage analysis (trained in scientific photography)\n\n\nMS Excel\nData management and reporting"
+  },
+  {
+    "objectID": "skills.html#laboratory-analysis",
+    "href": "skills.html#laboratory-analysis",
+    "title": "Analytical Skills",
+    "section": "Laboratory Analysis",
+    "text": "Laboratory Analysis\n\nNutrient analysis: flame photometry, atomic absorption spectrophotometry, titration, turbidimetry, colorimetry\nPlant physiological assays: chlorophyll, electrolyte leakage, membrane stability, leaf water potential\nBiochemical assays: proline, DPPH\nSoil and organic matter chemistry\nBiochar and fertilizer formulation"
+  },
+  {
+    "objectID": "skills.html#field-research",
+    "href": "skills.html#field-research",
+    "title": "Analytical Skills",
+    "section": "Field Research",
+    "text": "Field Research\n\nPot and field experimentation\nCrop monitoring and data collection\nWorking with farmers and field teams"
+  },
+  {
+    "objectID": "skills.html#a-small-example-in-r",
+    "href": "skills.html#a-small-example-in-r",
+    "title": "Analytical Skills",
+    "section": "A Small Example in R",
+    "text": "A Small Example in R\n\n# Replace these made-up numbers with real data or delete this section.\nlibrary(ggplot2)\n\nWarning: package 'ggplot2' was built under R version 4.4.3\n\nd &lt;- data.frame(\n  treatment = rep(c(\"Control\", \"Biochar\", \"Trichoderma\", \"Biochar + Trichoderma\"), each = 4),\n  yield = c(10, 11, 9, 10,  14, 13, 15, 14,  13, 14, 12, 13,  25, 26, 24, 25)\n)\nd$treatment &lt;- factor(d$treatment, levels = unique(d$treatment))\n\nggplot(d, aes(treatment, yield)) +\n  geom_boxplot(fill = \"#8fbc8f\") +\n  labs(x = NULL, y = \"Yield (illustrative values)\") +\n  theme_minimal(base_size = 13)"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Paul, T., Etu, S. Y., Ashwas, D., Datta, M., Joty, S. S., Mohiuddin, K. M., and Saha, B. K.* (2025). Organo-mineral nitrogen fertilizer enhances growth, nitrogen use efficiency, and protein content in red amaranth. Archives of Agriculture and Environmental Science, 10(4). Published 25 December 2025. Read paper"
+  },
+  {
+    "objectID": "publications.html#published",
+    "href": "publications.html#published",
+    "title": "Publications",
+    "section": "",
+    "text": "Paul, T., Etu, S. Y., Ashwas, D., Datta, M., Joty, S. S., Mohiuddin, K. M., and Saha, B. K.* (2025). Organo-mineral nitrogen fertilizer enhances growth, nitrogen use efficiency, and protein content in red amaranth. Archives of Agriculture and Environmental Science, 10(4). Published 25 December 2025. Read paper"
+  },
+  {
+    "objectID": "publications.html#under-review",
+    "href": "publications.html#under-review",
+    "title": "Publications",
+    "section": "Under Review",
+    "text": "Under Review\n\nBhuiyan, M. T., Etu, S. Y., Ashwas, D., Joty, S. S., Nahar, K., Khan, M. S. I., Hasan, M. K., Sultana, R., and Saha, B. K.* Organo-mineral amendments for remediation of heavy metal-contaminated soils: Mechanisms, recent advances, and future perspectives. Journal of Food Composition and Analysis (Elsevier). Under review."
+  },
+  {
+    "objectID": "publications.html#in-preparation",
+    "href": "publications.html#in-preparation",
+    "title": "Publications",
+    "section": "In Preparation",
+    "text": "In Preparation\n\n*Corresponding author: Prof. Dr. Biplob Kumar Saha"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Academic CV",
+    "section": "",
+    "text": "Download CV (PDF) Open in new tab"
+  },
+  {
+    "objectID": "awards.html",
+    "href": "awards.html",
+    "title": "Awards & Training",
+    "section": "",
+    "text": "National Science and Technology (NST) Fellowship, Ministry of Science and Technology, Bangladesh, for M.Sc. research in Agricultural Chemistry\n1st Runner-up, Hult Prize at Bangladesh Agricultural University (2023), an international social entrepreneurship competition"
+  },
+  {
+    "objectID": "awards.html#awards-and-honors",
+    "href": "awards.html#awards-and-honors",
+    "title": "Awards & Training",
+    "section": "",
+    "text": "National Science and Technology (NST) Fellowship, Ministry of Science and Technology, Bangladesh, for M.Sc. research in Agricultural Chemistry\n1st Runner-up, Hult Prize at Bangladesh Agricultural University (2023), an international social entrepreneurship competition"
+  },
+  {
+    "objectID": "awards.html#training",
+    "href": "awards.html#training",
+    "title": "Awards & Training",
+    "section": "Training",
+    "text": "Training\n\nData Analysis course covering RStudio, Minitab, GraphPad Prism, and MS Excel\nOne-day training in scientific photography, including image analysis with ImageJ\n7-day agricultural field training, Department of Extension Education, BAU"
+  },
+  {
+    "objectID": "awards.html#language-proficiency",
+    "href": "awards.html#language-proficiency",
+    "title": "Awards & Training",
+    "section": "Language Proficiency",
+    "text": "Language Proficiency\n\nIELTS Overall 7.5 (Listening 8.5, Reading 7.5, Writing 6.5, Speaking 7.0)\nBangla (native), English (fluent)"
+  },
+  {
+    "objectID": "awards.html#certificates",
+    "href": "awards.html#certificates",
+    "title": "Awards & Training",
+    "section": "Certificates",
+    "text": "Certificates"
+  },
+  {
+    "objectID": "awards.html#leadership",
+    "href": "awards.html#leadership",
+    "title": "Awards & Training",
+    "section": "Leadership",
+    "text": "Leadership\n\nFormer Organizing Secretary, BAU Musical Regiment (2023–2026)\nFormer Cultural Secretary, Ankur Cultural Organization (2024–2026)"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I welcome questions about my work and conversations about research collaboration and PhD opportunities.\n\n\n\nEmail\ndiganto.1902257@bau.edu.bd\n\n\nORCID\norcid.org/YOUR-ORCID-ID\n\n\nResearchGate\nResearchGate profile\n\n\nLinkedIn\ndiganto-ashwas\n\n\nLocation\nBangladesh\n\n\n\nDownload my CV"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Diganto Ashwas",
+    "section": "",
+    "text": "I am an agricultural chemistry researcher and a recipient of the National Science and Technology (NST) Fellowship from the Ministry of Science and Technology, Bangladesh. I completed my M.Sc. in Agricultural Chemistry at Bangladesh Agricultural University (CGPA 3.956/4.00), and I work on the ACIAR-funded project on soil health in Bangladesh (SLAM/2021/107).\nI am applying for PhD programs in the United States."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Diganto Ashwas",
+    "section": "",
+    "text": "I am an agricultural chemistry researcher and a recipient of the National Science and Technology (NST) Fellowship from the Ministry of Science and Technology, Bangladesh. I completed my M.Sc. in Agricultural Chemistry at Bangladesh Agricultural University (CGPA 3.956/4.00), and I work on the ACIAR-funded project on soil health in Bangladesh (SLAM/2021/107).\nI am applying for PhD programs in the United States."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Diganto Ashwas",
+    "section": "Research Interests",
+    "text": "Research Interests\nI want to develop sustainable soil and crop management strategies for climate-resilient agriculture. My work so far centers on biochar-based soil amendments, nutrient use efficiency, and how crops cope with stress such as soil salinity and drought."
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Diganto Ashwas",
+    "section": "What I Do",
+    "text": "What I Do\n\nDesign and run pot and field experiments on soil amendments and crop stress\nMeasure plant physiological and biochemical responses (chlorophyll, proline, electrolyte leakage, membrane stability, leaf water potential)\nAnalyze soil and plant nutrients (flame photometry, atomic absorption spectrophotometry, titration, colorimetry)\nAnalyze data in R, including ANOVA, post-hoc tests, and PCA"
+  },
+  {
+    "objectID": "index.html#how-i-work",
+    "href": "index.html#how-i-work",
+    "title": "Diganto Ashwas",
+    "section": "How I Work",
+    "text": "How I Work\nI plan experiments with proper design and replication, keep structured datasets, and analyze them in a reproducible way in R. I also work directly with farmers and field teams, so my questions come from real field problems."
+  },
+  {
+    "objectID": "index.html#highlights",
+    "href": "index.html#highlights",
+    "title": "Diganto Ashwas",
+    "section": "Highlights",
+    "text": "Highlights\n\nA biochar-Trichoderma composite raised sunflower grain yield by 152% under salinity stress compared with the untreated control.\nA biochar-coated urea slow-release fertilizer improved nitrogen use efficiency by 45%.\nFirst-author-level contribution to a published paper and a co-authored review under review (see Publications)."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research Experience",
+    "section": "",
+    "text": "Department of Agricultural Chemistry, Bangladesh Agricultural University | Nov 2024 – Jun 2025 Funded by ACIAR Project No. SLAM/2021/107. Supervisor: Prof. Dr. Biplob Kumar Saha.\nThesis: Biochar-Trichoderma Application for Enhancing Resilience in Sunflower to Salinity Stress for Better Yield and Nutritional Quality (submitted February 2026)\nQuestion. Can a biochar-Trichoderma composite help sunflower tolerate salinity and still give good yield and nutritional quality?\nMethods. I designed and ran a pot experiment on sunflower (BARI Surjomukhi-2) under non-saline (0.06 dS/m) and saline (12 dS/m) conditions. Treatments were control, biochar, Trichoderma, and the biochar-Trichoderma composite, in a completely randomized design with four replications. I measured:\n\ngrowth and yield\nphysiological traits: chlorophyll, electrolyte leakage, membrane stability, leaf water potential\nbiochemical traits: proline, DPPH\nseed and shoot nutrients: Ca, Mg, S, P, Na, K\n\nI analyzed the data in R using two-way ANOVA, Tukey’s HSD, and PCA.\nResult. The composite increased grain yield by 152% under salinity stress (131% overall) compared with the untreated control. Treated plants grown under saline conditions matched or exceeded the non-saline control."
+  },
+  {
+    "objectID": "research.html#m.sc.-thesis-researcher",
+    "href": "research.html#m.sc.-thesis-researcher",
+    "title": "Research Experience",
+    "section": "",
+    "text": "Department of Agricultural Chemistry, Bangladesh Agricultural University | Nov 2024 – Jun 2025 Funded by ACIAR Project No. SLAM/2021/107. Supervisor: Prof. Dr. Biplob Kumar Saha.\nThesis: Biochar-Trichoderma Application for Enhancing Resilience in Sunflower to Salinity Stress for Better Yield and Nutritional Quality (submitted February 2026)\nQuestion. Can a biochar-Trichoderma composite help sunflower tolerate salinity and still give good yield and nutritional quality?\nMethods. I designed and ran a pot experiment on sunflower (BARI Surjomukhi-2) under non-saline (0.06 dS/m) and saline (12 dS/m) conditions. Treatments were control, biochar, Trichoderma, and the biochar-Trichoderma composite, in a completely randomized design with four replications. I measured:\n\ngrowth and yield\nphysiological traits: chlorophyll, electrolyte leakage, membrane stability, leaf water potential\nbiochemical traits: proline, DPPH\nseed and shoot nutrients: Ca, Mg, S, P, Na, K\n\nI analyzed the data in R using two-way ANOVA, Tukey’s HSD, and PCA.\nResult. The composite increased grain yield by 152% under salinity stress (131% overall) compared with the untreated control. Treated plants grown under saline conditions matched or exceeded the non-saline control."
+  },
+  {
+    "objectID": "research.html#research-assistant",
+    "href": "research.html#research-assistant",
+    "title": "Research Experience",
+    "section": "Research Assistant",
+    "text": "Research Assistant\nGreen Chemistry Lab, Department of Agricultural Chemistry, Bangladesh Agricultural University | Feb 2024 – Present ACIAR project: “Developing and translating soil health information in Bangladesh with farmers and for farmers to build resilient agricultural systems” (SLAM/2021/107)\n\nBiochar-Trichoderma composite: formulated a soil amendment that increased sunflower grain yield by 152% under salinity stress.\nBiochar-coated urea (BCU): developed a slow-release fertilizer that improved nitrogen use efficiency by 45% and reduced nitrogen loss.\nField and pot trials: collected and analyzed soil and plant samples, working with farmers and field teams.\nRelated studies: contributed to a vermicompost-Trichoderma composite for drought tolerance in cauliflower, and assisted a fellow M.Sc. researcher with data collection and sample analysis in a biochar-silicon drought study on rice.\nData management: maintained structured datasets and prepared progress reports for supervisors, using RStudio, Minitab, GraphPad Prism, and MS Excel."
+  }
+]

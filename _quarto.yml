@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/*
+
+website:
+  title: "Diganto Ashwas"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research Experience
+      - href: publications.qmd
+        text: Publications
+      - href: skills.qmd
+        text: Analytical Skills
+      - href: awards.qmd
+        text: Awards & Training
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+  page-footer: "© 2026 Diganto Ashwas"
+
+format:
+  html:
+    theme: cosmo
+    toc: false
