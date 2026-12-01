@@ -1,9 +1,25 @@
 ---
-title: "Academic CV"
+title: Academic CV
 ---
 
-[Download CV (PDF)](files/Diganto-Ashwas-CV.pdf){.btn .btn-primary download="Diganto-Ashwas-CV.pdf"}
-[Open in new tab](files/Diganto-Ashwas-CV.pdf){.btn .btn-outline-secondary target="_blank"}
+[Download CV (PDF)](files/Diganto-Ashwas-CV.pdf){.btn .btn-primary download=Diganto-Ashwas-CV.pdf}
+[Open in new tab](files/Diganto-Ashwas-CV.pdf){.btn .btn-outline-secondary target=_blank}
 
 <iframe src="files/Diganto-Ashwas-CV.pdf" width="100%" height="900px"
         style="border:1px solid #ccc; margin-top:20px;"></iframe>
+
+<!--
+OPTIONAL: keep the CV in Google Drive instead, so updating the Drive file updates the site.
+1. In Drive, right-click the PDF, Share, General access: Anyone with the link (Viewer).
+2. Copy the FILE_ID from the link: drive.google.com/file/d/FILE_ID/view
+3. Delete the three blocks above and use these instead:
+
+[Download CV (PDF)](https://drive.google.com/uc?export=download&id=FILE_ID){.btn .btn-primary}
+[Open in new tab](https://drive.google.com/file/d/FILE_ID/view){.btn .btn-outline-secondary target=_blank}
+
+<iframe src="https://drive.google.com/file/d/FILE_ID/preview" width="100%" height="900px"
+        style="border:1px solid #ccc; margin-top:20px;"></iframe>
+
+To update later: in Drive, right-click the file, Manage versions, Upload new version.
+The link stays the same.
+-->
