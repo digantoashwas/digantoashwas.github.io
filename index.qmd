@@ -1,7 +1,7 @@
 ---
 title: "Diganto Ashwas"
 subtitle: "M.Sc. in Agricultural Chemistry | Research Assistant, Green Chemistry Lab, Bangladesh Agricultural University"
-image: images/profile.jpg
+image: images/Profile.jpg
 about:
   template: trestles
   image-width: 14em
