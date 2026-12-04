@@ -1,7 +1,7 @@
 ---
 title: "Diganto Ashwas"
 subtitle: "M.Sc. in Agricultural Chemistry | Research Assistant, Green Chemistry Lab, Bangladesh Agricultural University"
-image: images/profile.jpg
+image: images/Profile.jpg
 about:
   template: trestles
   image-width: 14em
@@ -14,10 +14,10 @@ about:
       href: https://www.linkedin.com/in/diganto-ashwas-0811a21b9
     - icon: person-badge
       text: ORCID
-      href: https://orcid.org/YOUR-ORCID-ID
+      href: https://orcid.org/0009-0001-9340-9547
     - icon: mortarboard
       text: ResearchGate
-      href: https://www.researchgate.net/profile/YOUR-PROFILE
+      href: https://www.researchgate.net/profile/Diganto-Ashwas?ev=hdr_xprf
     - icon: file-earmark-pdf
       text: CV
       href: cv.qmd
