@@ -1,6 +1,6 @@
 ---
 title: "Diganto Ashwas"
-subtitle: "M.Sc. in Agricultural Chemistry | Research Assistant, Green Chemistry Lab, Bangladesh Agricultural University"
+subtitle: "M.Sc. in Agricultural Chemistry | Research Assistant, Green Chemistry Lab, Bangladesh Agricultural University | Soil–Plant–Microbe Interactions | Crop Stress Physiology | Sustainable Agriculture"
 image: images/Profile.jpg
 about:
   template: trestles
@@ -25,9 +25,8 @@ about:
 
 ## About Me
 
-I am an agricultural chemistry researcher and a recipient of the National Science and Technology (NST) Fellowship from the Ministry of Science and Technology, Bangladesh. I completed my M.Sc. in Agricultural Chemistry at Bangladesh Agricultural University (CGPA 3.956/4.00), and I work on the ACIAR-funded project on soil health in Bangladesh (SLAM/2021/107).
-
-I am applying for PhD programs in the United States.
+I am a researcher passionate about understanding soil–plant–microbe interactions and developing sustainable solutions for agriculture. With an M.Sc. in Agricultural Chemistry from Bangladesh Agricultural University, my research focuses on biochar-based technologies, nutrient use efficiency, and crop resilience to salinity and drought. Driven by curiosity and a commitment to continuous learning, I aspire to bridge scientific discoveries with practical solutions for a more sustainable and climate-resilient agricultural future.
+I am applying for PhD programs.
 
 ## Research Interests
 
