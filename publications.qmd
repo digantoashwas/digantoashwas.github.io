@@ -5,7 +5,8 @@ title: Publications
 ```{r}
 #| echo: false
 #| results: asis
-pubs <- read.csv("publications.csv", stringsAsFactors = FALSE, na.strings = "")
+pubs <- read.csv("publications.csv", stringsAsFactors = FALSE, na.strings = "",
+                fileEncoding = "UTF-8-BOM")
 pubs$authors <- gsub("Ashwas, D.", "**Ashwas, D.**", pubs$authors, fixed = TRUE)
 has <- function(x) !is.na(x) & nzchar(trimws(x))
 

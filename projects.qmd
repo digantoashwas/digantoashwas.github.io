@@ -1,0 +1,26 @@
+---
+title: Projects
+---
+
+```{r}
+#| echo: false
+#| results: asis
+d <- read.csv("projects.csv", stringsAsFactors = FALSE, na.strings = "",
+                fileEncoding = "UTF-8-BOM")
+has <- function(x) !is.na(x) & nzchar(trimws(x))
+
+if (nrow(d) == 0) {
+  cat("*Projects coming soon.*\n")
+}
+
+for (i in seq_len(nrow(d))) {
+  cat("\n## ", d$title[i], "\n\n", sep = "")
+  meta <- c(d$period[i], d$status[i], d$funder[i])
+  meta <- meta[has(meta)]
+  if (length(meta) > 0) cat("*", paste(meta, collapse = " | "), "*\n\n", sep = "")
+  if (has(d$summary[i])) cat("**What it is.** ", d$summary[i], "\n\n", sep = "")
+  if (has(d$role[i]))    cat("**My role.** ",   d$role[i],    "\n\n", sep = "")
+  if (has(d$result[i]))  cat("**Result.** ",    d$result[i],  "\n\n", sep = "")
+  if (has(d$link[i]))    cat("[More information](", d$link[i], "){target=_blank}\n\n", sep = "")
+}
+```

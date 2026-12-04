@@ -23,7 +23,8 @@ lightbox: true
 ```{r}
 #| echo: false
 #| results: asis
-g <- read.csv("gallery.csv", stringsAsFactors = FALSE, na.strings = "")
+g <- read.csv("gallery.csv", stringsAsFactors = FALSE, na.strings = "",
+                fileEncoding = "UTF-8-BOM")
 
 g <- g[!is.na(g$file), ]
 found <- file.exists(file.path("images", "gallery", g$file))
